@@ -1,0 +1,158 @@
+<html><head><title>Healthcare Data Interoperability</title></head>
+<body style="font-family:sans-serif;max-width:900px;margin:2rem auto">
+<h1>Healthcare Data Interoperability (Synthetic)</h1>
+<p>Synthetic data (seed 42), no real patients. 2,900 records from
+3 providers merged into <b>2,000</b> unique de-identified patients
+(900 duplicates linked, 900
+patients seen by more than one provider).</p>
+<p>Defects caught: 8 invalid DOBs quarantined
+(5 recovered from another provider),
+7 DOB conflicts resolved,
+101 missing + 46 unmapped diagnoses.
+Final UNKNOWNs after merge: age 3,
+diagnosis 63, gender 10.
+Data-quality checks: 11/11 PASS.</p>
+<h2>Records and defects by provider</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>rows</th>
+      <th>invalid_dob</th>
+      <th>missing_diagnosis</th>
+      <th>unmapped_diagnosis</th>
+      <th>missing_phone</th>
+      <th>unknown_gender</th>
+    </tr>
+    <tr>
+      <th>provider</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>CityCare</th>
+      <td>1200</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <th>MetroClinics</th>
+      <td>1000</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>91</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <th>RuralHealth</th>
+      <td>700</td>
+      <td>8</td>
+      <td>101</td>
+      <td>46</td>
+      <td>0</td>
+      <td>24</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Patients by age band</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>patients</th>
+    </tr>
+    <tr>
+      <th>age_band</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0-17</th>
+      <td>263</td>
+    </tr>
+    <tr>
+      <th>18-29</th>
+      <td>312</td>
+    </tr>
+    <tr>
+      <th>30-44</th>
+      <td>367</td>
+    </tr>
+    <tr>
+      <th>45-59</th>
+      <td>375</td>
+    </tr>
+    <tr>
+      <th>60-74</th>
+      <td>380</td>
+    </tr>
+    <tr>
+      <th>75+</th>
+      <td>300</td>
+    </tr>
+    <tr>
+      <th>UNKNOWN</th>
+      <td>3</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Patients by primary diagnosis</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>patients</th>
+    </tr>
+    <tr>
+      <th>primary_diagnosis_code</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>F32</th>
+      <td>264</td>
+    </tr>
+    <tr>
+      <th>I10</th>
+      <td>261</td>
+    </tr>
+    <tr>
+      <th>J45</th>
+      <td>251</td>
+    </tr>
+    <tr>
+      <th>D50</th>
+      <td>248</td>
+    </tr>
+    <tr>
+      <th>N39</th>
+      <td>241</td>
+    </tr>
+    <tr>
+      <th>K21</th>
+      <td>232</td>
+    </tr>
+    <tr>
+      <th>M54</th>
+      <td>222</td>
+    </tr>
+    <tr>
+      <th>E11</th>
+      <td>218</td>
+    </tr>
+    <tr>
+      <th>UNKNOWN</th>
+      <td>63</td>
+    </tr>
+  </tbody>
+</table>
+</body></html>
